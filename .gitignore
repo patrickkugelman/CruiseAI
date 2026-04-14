@@ -1,0 +1,20 @@
+# Large video files
+*.mp4
+
+# Virtual environment
+../venv_cruise12/
+
+# Dataset images (too large for GitHub - download separately)
+datasets/sullychen/data/
+datasets/udacity/IMG/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
